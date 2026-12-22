@@ -526,4 +526,28 @@ export const projects: Project[] = [
       live: "https://recipes.ryangano.com/",
     },
   },
+  {
+    slug: "game-chooser",
+    category: "tabletop",
+    year: 2026,
+    screenshot: "/screenshots/game-chooser.jpg",
+    name: "Game Chooser",
+    tagline: "Find the right board game on our shelf for tonight",
+    description:
+      "Our family's board game collection, about 300 games, in one searchable list. Narrow it down by how many people are playing, the youngest player's age, how much time you have, difficulty, style, genre or theme, then browse what's left or let it pick one for you. Each game has a short description and a link to how-to-play videos, and a shelf map shows which cubby the box is in.",
+    technicalDescription:
+      "A static site with no framework, dependencies or build step: the whole catalog is one JSON file, filtered and grouped in the browser. Node.js scripts add new games, pull covers and box sizes from BoardGameGeek, and use those sizes to work out which cubby on the real shelf has room. Open pages compare their files with the live ones and offer a refresh when the catalog changes.",
+    tags: ["Vanilla JS", "GitHub Pages", "Game Companion"],
+    techStack: [
+      "Vanilla HTML / CSS / JavaScript",
+      "JSON-based game catalog and shelf plan",
+      "Node.js scripts (BoardGameGeek covers and box sizes, shelf planning)",
+      "No build step, no dependencies",
+      "GitHub Pages",
+    ],
+    links: {
+      repo: "https://github.com/RyanGano/game-chooser",
+      live: "https://games.ryangano.com/",
+    },
+  },
 ];
