@@ -550,4 +550,30 @@ export const projects: Project[] = [
       live: "https://games.ryangano.com/",
     },
   },
+  {
+    slug: "make-your-way",
+    category: "game",
+    year: 2026,
+    screenshot: "/screenshots/make-your-way.jpg",
+    name: "Make Your Way",
+    tagline: "Illustrated stories where you choose what happens next",
+    description:
+      "A small library of illustrated branching stories, from a lighthouse mystery to a research station under the ice of Europa. Read a passage, pick what happens next, and keep going until you reach one of the 20 or more endings in each story. You can also type an action in your own words or talk to the characters you meet. A map fills in with the places you've been, so you can go back and choose differently.",
+    technicalDescription:
+      "A static site with no framework or build step: each story is a plain text file, and a script checks it for broken links, loops, dead ends and reading time. The optional storyteller is a Cloudflare Worker running Llama 3.1 8B on Workers AI. It matches typed actions to the choices already written and never invents new branches. If it can't be reached, the stories still work with their buttons alone. The line drawings are generated with FLUX.",
+    tags: ["Vanilla JS", "GitHub Pages", "Books & Publishing", "Browser Game"],
+    techStack: [
+      "Vanilla HTML / CSS / JavaScript",
+      "Plain-text story format with a Node.js checker",
+      "Cloudflare Workers + Workers AI (Llama 3.1 8B)",
+      "FLUX schnell (line-art illustrations)",
+      "localStorage (reading progress and endings found)",
+      "No build step, no dependencies",
+      "GitHub Pages",
+    ],
+    links: {
+      repo: "https://github.com/RyanGano/make-your-way",
+      live: "https://make-your-way.ryangano.com/",
+    },
+  },
 ];
